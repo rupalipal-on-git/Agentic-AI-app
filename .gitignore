@@ -1,0 +1,25 @@
+
+# API secrets
+.env
+*.env
+groq api key.txt
+tavily api key.txt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+rag_clean/
+
+# Generated research data
+knowledge_base.txt
+
+__pycache__/
+.ipynb_checkpoints/
